@@ -2,7 +2,7 @@ import requests
 import numpy as np
 import matplotlib.pyplot as plt
 
-URL = "http://127.0.0"
+URL = "http://" + "127.0.0.1:8000/analyze"
 SIGNAL_PATH = "test_data/raw_signal.txt"
 FS = 250.0
 
